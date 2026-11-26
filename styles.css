@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    padding: 0;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+body {
+    display: grid;
+    flex-direction: row;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 12px;
+    padding: 12px;
+    overflow: auto;
+    width: 100%;
+}
+
+.product {
+    text-decoration: none;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .08);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 1.2rem;
+    transition: all .6s;
+    font-family: sans-serif;
+    color: black;
+    width: 100%;
+    height: min-content;
+}
+
+.product > .image {
+    width: 100%;
+    margin-bottom: 6px;
+}
+
+.product > .title {
+    font-size: 16px;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+.product > .price {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.categories {
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    font-family: sans-serif;
+    border-right: 1px solid gainsboro;
+    overflow: auto;
+}
+
+.category:first-child {
+    border-top: 1px solid gainsboro;
+}
+
+.category {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    width: 100%;
+    height: 62px;
+    border-bottom: 1px solid gainsboro;
+    padding-left: 20px;
+    text-decoration: none;
+}
+
+.category.selected {
+    color: red;
+}
